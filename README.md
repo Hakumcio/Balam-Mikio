@@ -1,1 +1,2 @@
-# Balam-Mikio
+# Balam Mikio
+Upload all files and folders to the GitHub repository root. Enable GitHub Pages. For Electron Builder APPX use icons/icon-512.png as icon.png and copy windows-icons/*.png into build/appx. Set the exact Partner Center identity and publisher before packaging. Restrict build.files to main.js, package.json and icon.png to avoid including old extracted packages. Verify all six assets inside the resulting APPX.
